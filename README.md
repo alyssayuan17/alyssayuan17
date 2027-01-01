@@ -4,7 +4,7 @@
 
 **let's connect!**
   
-  ᯓ website: [alyssayuan.com]([url](https://www.alyssayuan.com/))
+  ᯓ website: www.alyssayuan.com
   
   ᯓ mail: alyssa.yuanx@gmail.com
   
