@@ -3,6 +3,7 @@
 - prev. swe @ scotiabank -> modernized web digital retail banking platform
 
 **let's connect!**
+  
   ᯓ website: alyssayuan.com
   
   ᯓ mail: ayyuan@uwaterloo.ca
