@@ -4,9 +4,9 @@
 
 **let's connect!**
   
-  ᯓ website: alyssayuan.com
+  ᯓ website: [alyssayuan.com]([url](https://www.alyssayuan.com/))
   
-  ᯓ mail: ayyuan@uwaterloo.ca
+  ᯓ mail: alyssa.yuanx@gmail.com
   
   ᯓ linkedin: www.linkedin.com/in/yuanalyssa/
   
