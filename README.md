@@ -3,12 +3,13 @@
 - prev. swe @ scotiabank -> modernized web digital retail banking platform
 
 **let's connect!**
-
-  ᯓ 💌 mail: ayyuan@uwaterloo.ca
+  ᯓ website: alyssayuan.com
   
-  ᯓ 🌐 linkedin: www.linkedin.com/in/yuanalyssa/
+  ᯓ mail: ayyuan@uwaterloo.ca
   
-  ᯓ 💻 devpost: https://devpost.com/alyssa-yuan
+  ᯓ linkedin: www.linkedin.com/in/yuanalyssa/
+  
+  ᯓ devpost: https://devpost.com/alyssa-yuan
 
 <!--
 **alyssayuan17/alyssayuan17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
